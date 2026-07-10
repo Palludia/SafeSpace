@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+@plugin 'flowbite/plugin';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+	--font-dynapuff: 'DynaPuff', sans-serif;
+	--font-pt-mono: 'PT MONO', monospace;
+}
+/* 
+body {
+	font-family: var(--font-pt-mono);
+} */
+
+@source '../node_modules/flowbite-svelte/dist';
+@source '../node_modules/flowbite-svelte-icons/dist';
